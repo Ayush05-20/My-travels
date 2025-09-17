@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Playwrite+VN:wght@100..400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="Flight-main.css" />
+    <title>Flight</title>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="navbar-content">
+        <span class="navbar-title"
+          ><a href="/Home.html">My <br />Travels</a></span
+        >
+
+        <div class="navbar-icons">
+          <span class="currency">NPR</span>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg"
+            alt="Icon"
+            class="icon"
+          />
+          <span class="question-mark"><a href="/contact.html">?</a></span>
+          <a href="/login-.html"
+            ><img src="./img-folder/logo.png" alt="login" class="img-login"
+          /></a>
+        </div>
+      </div>
+      <div class="top-nav">
+        <span class="nav-item">
+          <img src="./img-folder/Home.png" alt="Home Icon" class="nav-icon" />
+          <a href="/Home.html">Home</a>
+        </span>
+        <span class="nav-item">
+          <img src="./img-folder/stay-logo.png" class="nav-icon" />
+          <a href="/stay.html">stay</a>
+        </span>
+        <button class="flight-btn">
+          <img src="./img-folder/Flight-logo.png" class="nav-icon" /> flight
+        </button>
+        <span class="nav-item">
+          <img src="./img-folder/car logo.png" class="nav-icon" />
+          <a href="/car-rantals.html">Car Rentals </a></span
+        >
+        <span class="nav-item">
+          <img src="./img-folder/taxi.png" class="nav-icon" /> Airport taxis
+        </span>
+      </div>
+    </nav>
+    <div class="flight-serch-container">
+      <h1 class="flight-search-title">Find Your Flight</h1>
+      <img
+        src="./img-folder/Fight-img.jpg"
+        alt="Flight"
+        class="flight-search-image"
+      />
+    </div>
+    <div class="search-box">
+      <div class="trip-type">
+        <label> <input type="radio" name="trip" checked /> One Way </label>
+        <label> <input type="radio" name="trip" checked /> Two Way </label>
+      </div>
+      <div class="from-container">
+        <div class="form-group">
+          <label for="">From</label>
+          <input type="text" placeholder="Departure city" />
+        </div>
+        <div class="form-group">
+          <label for="">To</label>
+          <input type="text" placeholder="Destination city" />
+        </div>
+        <div class="form-group">
+          <label for="">Departure Date</label>
+          <input type="date" />
+        </div>
+        <div class="form-group">
+          <label for="">Return Date</label>
+          <input type="date" />
+        </div>
+        <div class="form-group">
+          <label for="">Adults</label>
+          <select>
+            <option>0</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="">Children</label>
+          <select>
+            <option>0</option>
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+          </select>
+        </div>
+      </div>
+      <button class="search-btn">Search for Flight</button>
+    </div>
+    <footer class="footer">
+      <nav class="footer-links">
+        <a href="#terms" class="footer-link">Terms and Conditions</a>
+        <a href="#privacy" class="footer-link">Privacy & Cookie Statement</a>
+        <a href="#about" class="footer-link">About My travelers</a>
+      </nav>
+      <p class="copyright">
+        Copyright©
+        <span class="brand-name">My Travels</span>
+        ™. All rights reserved
+      </p>
+    </footer>
+  </body>
+</html>

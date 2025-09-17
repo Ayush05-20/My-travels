@@ -1,0 +1,455 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+body {
+    font-family: 'Nuntio Sans', sans-serif;
+  
+  
+}
+  
+.navbar {
+    background-color: #0057B8; 
+    padding: 20px 100px;
+}
+  
+.navbar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+}
+  
+.navbar-title {
+    color: white;
+    font-size: 24px; 
+    font-style: italic; 
+    cursor: pointer; 
+}
+  
+.navbar-title a{
+    text-decoration: none;
+    color: inherit;
+}
+.navbar-icons {
+    display: flex;
+    align-items: center;
+    margin: 20px;
+}
+.icon {
+      width: 30px; 
+      height: auto;
+      margin-left: 20px;
+      border-radius: 50%;
+    
+    }
+.currency{
+      color: #fff8f8;
+      padding: 15px;
+      margin-left: 20px;
+    }
+.login{
+      padding: 15px;
+      border-radius: 50px;
+      margin-left: 20px;
+      
+    }
+.question-mark {
+      background-color: white;
+      border-radius: 50%;
+      padding: 5px;
+      font-size: 18px; 
+      line-height: 1; 
+      margin-left: 20px;
+    }
+.img-login{
+      width: 30px;
+      height: 30px;
+      margin: 14px;
+      margin-left: 20px;
+    }
+.top-nav {
+        background-color: transparent;
+        display: flex;
+        justify-content: left;
+        padding-top: 20px;
+        margin-left: -16px;
+        margin-top: -16px;
+    }
+    
+.nav-item {
+        color: white;
+        font-size: 10px;
+        margin: 0 20px;
+        display: flex;
+        align-items: center;
+    }
+    
+.nav-icon {
+        width: 20px;
+        margin-right: 8px;
+    }
+.car-btn {
+        background: none;
+        border: 2px solid white;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 50px;
+        font-size: 10px;
+        display: flex;
+        align-items: center;
+    }
+    
+.car-btn img {
+        width: 20px;
+        margin-right: 8px;
+    }
+
+.nav-item a {
+        text-decoration: none;
+        color: inherit; 
+      }
+.question-mark a
+{
+        text-decoration: none;
+      
+}
+.container {
+        text-align: center;
+        color: white;
+        position: relative;
+        width: 100%;
+        height: 80%;
+        border-radius: 0px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(rgba(0, 123, 255, 0.6), rgba(110, 138, 251, 0.6)),
+                    url('img-folder/car-rentals.jpg');
+        background-size: cover;
+        background-position: center;
+}
+
+h1, p {
+        margin: 10px 0;
+        color: white;
+        border-radius: 10px;
+        
+}
+
+.search-box {
+        background: #F4BF52;
+        padding: 20px;
+        border-radius: 10px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+}
+
+.search-box input, .search-box button {
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        outline: none;
+}
+
+.search-box input {
+        flex: 1;
+}
+
+.search-box button {
+        background: #0057B8;
+        color: white;
+        cursor: pointer;
+}
+
+.options {
+        margin-top: 10px;
+}
+
+.option {
+        display: inline-block;
+        background: #0057B8;
+        padding: 10px;
+        border-radius: 10px;
+        color: white;
+        cursor: pointer;
+}
+
+.option input {
+        margin-right: 5px;
+}
+
+.item{
+    margin-right: 20px;
+}
+
+.flexible-rentals-section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    gap: 40px 45px;
+    padding: 72px 80px;
+
+}
+.feature-item{
+    display: flex;
+    justify-content: flex-start;
+    min-width: 40px;
+    align-items: center;
+    gap: 17px;
+    margin: auto 0;
+    
+
+}
+.feature-icon{
+    aspect-ratio: 1;
+    object-fit: contain;
+    object-position: center;
+    width: 57px;
+    height: 57px;
+    
+}
+.feature-content{
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    justify-content: flex-start;
+    width: 264px;
+    margin: auto 0;
+
+}
+.feature-title{
+    font-weight: 700;
+}
+.feature-description{
+    font-weight: 400;
+    line-height: 14px;
+    color: #000000;
+}
+.no-hidden-fees{
+    display: flex;
+    justify-content: center;
+   
+    min-width: 240px;
+    align-items: center;
+    gap: 24px;
+    margin: auto 0;
+
+}
+.no-hidden-icon{
+    aspect-ratio: 0.06;
+    object-fit: contain;
+    object-position:center ;
+    width: 50px;
+
+    margin: auto 0;
+}
+.no-hidden-content{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 238px;
+    margin: auto 0;
+}
+.no-hidden-fees-description {
+    font-weight: 400;
+    margin-top: 6px;
+    color: #000000;
+}
+.reviews-feature {
+    align-self: stretch;
+    display: flex;
+    min-width: 240px;
+    align-items: end;
+    gap: 21px;
+    justify-content: start;
+    margin: auto 0;
+}
+.reviews-icon {
+    aspect-ratio: 1.19;
+    object-fit: contain;
+    object-position: center;
+    width: 83px;
+}
+  .reviews-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    width: 190px;
+}
+.reviews-title {
+    font-weight: 700;
+}
+.reviwes-description {
+    font-weight: 400;
+    margin-top: 6px;
+    color: #000;
+  }
+.footer{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 77px 80px;
+  
+  }
+  .footer-links{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    gap: 39px;
+    color: #000001;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+  .footer-link{
+    align-self: stretch;
+    margin: auto 0;
+    color: #0057B8;
+  }
+  .copyright{
+    color: #000000;
+    line-height: 24px;
+    margin-top: 12px;
+  }
+  .brand-name{
+    color : rgba(0, 87, 184, 1);
+  }
+
+  .footer-link{
+    text-decoration: none;
+    
+  }
+@media screen and (max-width: 768px) {
+   
+    .navbar {
+        padding: 10px 20px;
+    }
+
+    .navbar-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .navbar-icons {
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    .icon {
+        width: 25px; 
+        margin-left: 10px;
+    }
+
+    .currency, .login {
+        padding: 10px;
+        margin-left: 10px;
+    }
+
+    .top-nav {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin: 0;
+        padding: 10px 0;
+    }
+
+    .nav-item {
+        font-size: 16px;
+        margin: 5px 0;
+    }
+
+    .car-btn {
+        border: 1px solid white; 
+        padding: 8px 15px;
+        font-size: 16px; 
+    }
+
+   
+    .container {
+        padding: 20px;
+        height: auto;
+        text-align: center;
+       
+        
+    }
+    
+
+    h1, p {
+        font-size: 18px;
+        padding: 10px;
+    }
+
+    
+    .search-box {
+        flex-direction: column;
+        gap: 5px;
+        padding: 15px;
+    }
+
+    .search-box input, .search-box button {
+        width: 100%;
+    }
+
+ 
+    .flexible-rentals-section {
+        flex-direction: column;
+        padding: 40px 20px;
+        gap: 20px;
+    }
+
+    .feature-item, .no-hidden-fees, .reviews-feature {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .feature-icon, .no-hidden-icon, .reviews-icon {
+        width: 40px;
+        height: auto;
+    }
+    .options {
+      margin-top: 10px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px; 
+      justify-content: center;
+    }
+
+    .option {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0057B8;
+      padding: 10px;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+      width: 100%; 
+      max-width: 250px; 
+      text-align: center;
+    }
+
+  .option input {
+      margin-right: 5px;
+    } 
+
+    .footer {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}

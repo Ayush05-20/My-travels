@@ -1,0 +1,212 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Nuntio Sans', sans-serif;
+}
+
+.navbar {
+    background-color: #0057B8; 
+    padding: 20px 100px;
+     
+}
+
+.navbar-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.navbar-title {
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    font-style: italic;
+   
+}
+.navbar-title a{
+    text-decoration: none;
+    color: inherit;
+}
+.navbar-icons {
+    display: flex;
+    align-items: center;
+    margin: 20px;
+
+}
+
+.icon {
+    width: 30px;
+    height: auto;
+    margin-right: 20px;
+}
+
+.question-mark {
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    font-size: 18px;
+    line-height: 1;
+}
+.question-mark a{
+    text-decoration: none;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 400px;
+    background-color: #F4F8F9;
+    
+}
+h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    text-align: left;
+}
+p {
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 20px;
+    
+}
+.p1{
+    text-align: left;
+
+}
+.p-email{
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.email-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    border-color: #333;
+}
+.continue-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 1px;
+    background-color: #0057B8;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 16px;
+}
+.continue-button:hover {
+    background-color: #0056b3;
+}
+.or-p{
+    color: #5A5D65;
+}
+.social-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+.social-buttons button {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f4f4f4;
+    color: #333;
+    font-size: 14px;
+    cursor: pointer;
+    margin: 0 5px;
+}
+.social-buttons button:hover {
+    background-color: #ddd;
+}
+.footer p{
+    font-size: 12px;
+    color: #5A5D65;
+}
+.footer a {
+    color: #386BF1;
+    text-decoration: none;
+}
+.footer a:hover {
+    text-decoration: underline;
+}
+
+.email-button {
+    background-color: #4267B2; 
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    outline: none;
+}
+
+.alternative-options {
+    margin-top: 20px;
+}
+
+.icon-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.icon {
+    width: 30px;
+    height: auto;
+    cursor: pointer;
+}
+.main-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px;
+    }
+    .navbar-title {
+        font-size: 18px;
+    }
+    .icon {
+        width: 20px;
+        margin-right: 10px;
+    }
+    .main-container {
+        margin-top: 30px;
+        padding: 10px;
+    }
+    .container {
+        width: 95%;
+    }
+    h1 {
+        font-size: 20px;
+    }
+    .social-buttons {
+        flex-direction: column;
+    }
+    .social-buttons button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
